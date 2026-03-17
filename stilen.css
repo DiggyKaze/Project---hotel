@@ -1,0 +1,372 @@
+/* ====== Grundlayout ====== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+}
+
+header {
+    background: #111827;
+    color: #ececec;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+/* ====== Start och bokning ====== */
+nav a {
+    color: #ffffff;
+    margin-left: 16px;
+    text-decoration: none;
+    font-size: 14px;
+    border: 1px solid #9ca3af;
+    padding: 6px 12px;
+    border-radius: 999px;
+}
+
+nav a:hover {
+    background: #fefeff;
+    color: #070808;
+}
+
+/* ====== Huvudinnehåll ====== */
+
+
+
+
+
+
+main {
+    max-width: 930px;
+    margin: 32px auto;
+    padding: 24px;
+
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 13px;
+    line-height: 1.5;
+}
+
+.welcome-box {
+    background: #f5f5f5;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    padding: 24px;
+}
+/* ====== Våra Hotell ====== */
+.locations {
+    margin-top: 28px;
+}
+
+.locations h2 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin-bottom: 20px;
+    text-shadow:
+        -1px -1px 0 rgb(3, 3, 3),
+         1px -1px 0 black,
+        -1px  1px 0 black,
+         1px  1px 0 black;
+}
+/* ====== Kort med bilder och texten ====== */
+.location-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.location-card {
+    width: 280px;
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 16px;
+    border: 1px solid white;   
+    padding: 20px;
+    color: rgb(252, 249, 249);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    overflow: hidden;
+}
+
+.location-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 7, 7, 0.35);
+}
+
+.location-card h3,
+.location-card p {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 8px 0;
+}
+
+.stockholm {
+    background-image: url("Stockholm.png");
+}
+
+.goteborg {
+    background-image: url("Göteborg.png");
+}
+
+.malmo {
+    background-image: url("malmö.png");
+}
+
+/* ====== Små texter ====== */
+.smalltext {
+    color: #07090a;
+    font-size: 13px;
+}
+
+/* ====== Rumsväljare ====== */
+
+.room-title {
+    text-align: center;
+    color: white;
+    font-size: 64px;
+    margin-bottom: 30px;
+
+    text-shadow:
+        -1px -1px 0 black,
+         1px -1px 0 black,
+        -1px  1px 0 black,
+         1px  1px 0 black;
+}
+
+.room-section {
+    margin-top: 180px;
+}
+
+
+.room-selection {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 0;
+}
+
+
+.room-card{
+width:240px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+border:1px solid #ccc;
+padding:140px 20px 20px 20px;
+background-color:white;
+position:relative;
+display:flex;
+flex-direction:column;
+}
+
+.room-card.standard::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:120px;
+
+background-image:url("standardroom.png");
+background-size:cover;
+background-position:center;
+
+border-radius:12px 12px 0 0;
+}
+
+.room-card.deluxe::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:120px;
+
+background-image:url("deluxroom.png");
+background-size:cover;
+background-position:center;
+
+border-radius:12px 12px 0 0;
+}
+
+.room-card.suite::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:120px;
+
+background-image:url("suiteroom.png");
+background-size:cover;
+background-position:center;
+
+border-radius:12px 12px 0 0;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.room-price {
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 1px;
+}
+.room-card ul {
+    padding-left: 20px;
+    margin-bottom: 12px;
+    flex-grow: 1;
+}
+
+.choose-btn {
+    width: 100%;
+    padding: 10px;
+    background: #111827;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+
+}
+
+.choose-btn:hover {
+    background: #374151;
+}
+
+
+
+/* ====== Formulär ====== */
+
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+}
+
+.booking-form {
+    background: #f7f7f3;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    padding: 24px;
+}
+
+
+.form-row {
+    margin-bottom: 12px;
+}
+
+.form-row label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #080b11;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #090f14;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #22c55e; 
+    box-shadow: 0 0 4px #22c55e; 
+}
+
+
+/* ====== Knapp ====== */
+.btn-primary {
+    margin-top: 8px;
+    background: #edeef0;
+    color: #040505;
+    border: 0.5px solid black;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #f8f8fa;
+}
+
+/* ====== Bekräftelse ====== */
+.confirmation {
+    padding: 16px;
+    border-radius: 12px;
+    background: #ecfdf3;
+    border: 1px solid #22c55e55;
+    color: #060a08;
+    margin-top: 16px;
+}
+
+.confirmation h3 {
+    margin-bottom: 8px;
+}
+
+.index-background {
+    background-image: url("hotel.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.booking-background {
+    background-image: url("reception.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ====== Footer ====== */
+.footer {
+        position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+
+    color: #fdfdff;
+    text-align: center;
+  
+    width: fit-content;
+    margin: 40px auto 20px auto;
+    
+    font-size: 14px;
+
+        text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
+
+}
